@@ -3,6 +3,13 @@
 All notable changes to this image are documented here. The full text of each
 release is in `.github/release-notes/`.
 
+## 1.0.4 - 2026-12-04
+
+The image follows a newer Excalidraw, the store moves to SQLite 1.64.0 on a
+fresh Node.js base image, and the README gains a TrueNAS button.
+
+See [.github/release-notes/v1.0.4.md](.github/release-notes/v1.0.4.md).
+
 ## 1.0.3 - 2026-11-25
 
 Excalidraw starts on Proxmox VE, the image follows a newer Excalidraw with
