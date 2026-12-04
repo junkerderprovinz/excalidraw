@@ -53,7 +53,10 @@ COPY frontend/firebase.ts excalidraw-app/data/firebase.ts
 # which is the one thing this image exists to avoid. Replaced, not deleted:
 # App.tsx imports both of its exports.
 COPY frontend/ExportToExcalidrawPlus.tsx excalidraw-app/components/ExportToExcalidrawPlus.tsx
-RUN yarn install --frozen-lockfile --network-timeout 600000
+# pnpm comes from corepack, at the version package.json pins.
+ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+RUN corepack enable \
+ && pnpm install --frozen-lockfile --config.fetch-timeout=600000
 ENV VITE_APP_BACKEND_V2_GET_URL=/api/v2/scenes/ \
     VITE_APP_BACKEND_V2_POST_URL=/api/v2/scenes \
     # "/" and not an empty string: socket.io resolves a leading slash against
@@ -63,7 +66,7 @@ ENV VITE_APP_BACKEND_V2_GET_URL=/api/v2/scenes/ \
     VITE_APP_ENABLE_TRACKING=false \
     VITE_APP_FIREBASE_CONFIG={} \
     NODE_OPTIONS=--max-old-space-size=4096
-RUN yarn build:app:docker
+RUN pnpm build:app:docker
 
 # The store. The usual self-hosted one is a Node service whose published image
 # has not moved since February 2022; this is a single static binary over SQLite
