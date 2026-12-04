@@ -33,7 +33,7 @@
 # The upstream commit this image is built from. Pinned, never "main": a
 # whiteboard that rebuilds into something different every night cannot be
 # supported, and the frontend patch has to be re-checked whenever it moves.
-ARG EXCALIDRAW_SHA=4a12effe9a774816dcdaf2cd9d40adf3c246c9b5
+ARG EXCALIDRAW_SHA=4372494df0805507ec302026cdc69ae76b9304dc
 
 # The SPA, built once on the build platform: the output is JavaScript and the
 # same for every target, while compiling Excalidraw under QEMU for arm64 takes the
@@ -53,7 +53,10 @@ COPY frontend/firebase.ts excalidraw-app/data/firebase.ts
 # which is the one thing this image exists to avoid. Replaced, not deleted:
 # App.tsx imports both of its exports.
 COPY frontend/ExportToExcalidrawPlus.tsx excalidraw-app/components/ExportToExcalidrawPlus.tsx
-RUN yarn install --frozen-lockfile --network-timeout 600000
+# pnpm comes from corepack, at the version package.json pins.
+ENV COREPACK_ENABLE_DOWNLOAD_PROMPT=0
+RUN corepack enable \
+ && pnpm install --frozen-lockfile --config.fetch-timeout=600000
 ENV VITE_APP_BACKEND_V2_GET_URL=/api/v2/scenes/ \
     VITE_APP_BACKEND_V2_POST_URL=/api/v2/scenes \
     # "/" and not an empty string: socket.io resolves a leading slash against
@@ -63,7 +66,7 @@ ENV VITE_APP_BACKEND_V2_GET_URL=/api/v2/scenes/ \
     VITE_APP_ENABLE_TRACKING=false \
     VITE_APP_FIREBASE_CONFIG={} \
     NODE_OPTIONS=--max-old-space-size=4096
-RUN yarn build:app:docker
+RUN pnpm build:app:docker
 
 # The store. The usual self-hosted one is a Node service whose published image
 # has not moved since February 2022; this is a single static binary over SQLite

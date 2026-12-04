@@ -51,9 +51,9 @@ import type {
 
 import { FILE_CACHE_MAX_AGE_SEC } from "../app_constants";
 
-import { getSyncableElements } from ".";
+import { getSyncableElements } from "./syncable";
 
-import type { SyncableExcalidrawElement } from ".";
+import type { SyncableExcalidrawElement } from "./syncable";
 import type Portal from "../collab/Portal";
 import type { Socket } from "socket.io-client";
 
