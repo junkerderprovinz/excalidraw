@@ -3,7 +3,7 @@
 All notable changes to this image are documented here. The full text of each
 release is in `.github/release-notes/`.
 
-## 1.0.4 - 2026-12-04
+## 1.0.4 - 2026-12-05
 
 The image follows a newer Excalidraw, the store moves to SQLite 1.64.0 on a
 fresh Node.js base image, and the README gains a TrueNAS button.
