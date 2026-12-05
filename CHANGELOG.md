@@ -3,6 +3,12 @@
 All notable changes to this image are documented here. The full text of each
 release is in `.github/release-notes/`.
 
+## 1.0.6 - 2026-12-05
+
+Dashboards that read container labels list Excalidraw on their own.
+
+See [.github/release-notes/v1.0.6.md](.github/release-notes/v1.0.6.md).
+
 ## 1.0.5 - 2026-12-05
 
 The room server gets fixed versions of ws and engine.io, and the image moves
