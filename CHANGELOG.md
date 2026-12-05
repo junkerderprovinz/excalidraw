@@ -3,6 +3,13 @@
 All notable changes to this image are documented here. The full text of each
 release is in `.github/release-notes/`.
 
+## 1.0.5 - 2026-12-05
+
+The room server gets fixed versions of ws and engine.io, and the image moves
+to Alpine 3.25.
+
+See [.github/release-notes/v1.0.5.md](.github/release-notes/v1.0.5.md).
+
 ## 1.0.4 - 2026-12-05
 
 The image follows a newer Excalidraw, the store moves to SQLite 1.64.0 on a
