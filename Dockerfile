@@ -129,6 +129,15 @@ ENV STORE_ADDR=127.0.0.1:8081 \
     ROOM_PORT=8082 \
     TZ=Etc/UTC
 
+# Dashboards such as Homepage and Glance list a container from these labels.
+LABEL homepage.group="Productivity" \
+      homepage.name="Excalidraw" \
+      homepage.icon="https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/excalidraw/icon.png?v=2" \
+      homepage.description="Hand-drawn whiteboard with live collaboration" \
+      glance.name="Excalidraw" \
+      glance.icon="https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/excalidraw/icon.png?v=2" \
+      glance.description="Hand-drawn whiteboard with live collaboration"
+
 EXPOSE 80 443
 VOLUME ["/config"]
 
