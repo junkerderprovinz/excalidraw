@@ -99,7 +99,7 @@ COPY --from=room /excalidraw-room/dist ./dist
 # Removes the last outbound references at build time, so the running container
 # never reaches for the network and a build that cannot make the image
 # self-contained fails instead of shipping.
-FROM --platform=$BUILDPLATFORM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS patch
+FROM --platform=$BUILDPLATFORM alpine:3.25@sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e AS patch
 RUN apk add --no-cache python3
 COPY --from=web /src/excalidraw-app/build /html
 COPY rootfs/usr/local/bin/patch-spa.py /patch-spa.py
