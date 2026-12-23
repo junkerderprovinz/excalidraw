@@ -33,7 +33,7 @@
 # The upstream commit this image is built from. Pinned, never "main": a
 # whiteboard that rebuilds into something different every night cannot be
 # supported, and the frontend patch has to be re-checked whenever it moves.
-ARG EXCALIDRAW_SHA=0d0121807d4ba7ec50b87f70f2cfcb9dc8817a91
+ARG EXCALIDRAW_SHA=c2afe49b0c37eef1983e65fc6a4a15d873a1fd0c
 
 # The SPA, built once on the build platform: the output is JavaScript and the
 # same for every target, while compiling Excalidraw under QEMU for arm64 takes the
