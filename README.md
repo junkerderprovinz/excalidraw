@@ -87,19 +87,17 @@ If it has earned a place on your server or computer, toss a coin to your knight:
 
 The drawing and the names in these pictures are made up.
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-1-light.png" alt="An Excalidraw board in dark mode with a plan for a garden shed, and the cursor of a second person called Jonas" width="100%"></picture></p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-1.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-1-light.png" alt="An Excalidraw board in dark mode with a plan for a garden shed, and the cursor of a second person called Jonas" width="100%"></picture><br>
+  Send a friend the link and sketch on the same board at the same time.
+</p>
 
-### Draw together, on your own server
+<br><br>
 
-Send a friend the link and sketch on the same board at the same time. The session runs through the container at your home.
-
-<br>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-2-light.png" alt="The live collaboration dialog with a session link at nas.local, its QR code and the button to stop the session" width="100%"></picture></p>
-
-### Your link. Your key.
-
-The session link and its QR code point at your server. Everything is encrypted in the browser, so the container only stores what it cannot read.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-2.png"><img src="https://raw.githubusercontent.com/junkerderprovinz/excalidraw/main/.github/assets/screenshots/excalidraw-2-light.png" alt="The live collaboration dialog with a session link at nas.local, its QR code and the button to stop the session" width="100%"></picture><br>
+  The session link and its QR code point at your server.
+</p>
 
 <br>
 
