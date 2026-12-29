@@ -108,8 +108,10 @@ RUN python3 /patch-spa.py /html
 FROM node:24-alpine@sha256:0b019592717d952c939500c73f855a8441f7b6d0b9ad4b4cdcaf086c7de477c4
 
 # Nothing here runs a package manager after the build, so npm, corepack and
-# yarn from the base image go, and their advisories with them.
-RUN apk add --no-cache nginx openssl tini \
+# yarn from the base image go, and their advisories with them. The upgrade
+# takes Alpine fixes that are newer than the node image.
+RUN apk upgrade --no-cache \
+ && apk add --no-cache nginx openssl tini \
  && rm -f /etc/nginx/http.d/default.conf \
  && rm -rf /usr/local/lib/node_modules /opt/yarn-v* \
            /usr/local/bin/npm /usr/local/bin/npx /usr/local/bin/corepack \
